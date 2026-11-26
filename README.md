@@ -6,21 +6,20 @@ Public website for Puerta Labs B.V., served with GitHub Pages.
 
 ```
 website/
-├── .github/workflows/pages.yml   Deploys the public/ folder automatically
-├── public/                       Everything in here is published
+├── .github/workflows/pages.yml   Deploys the landing site automatically
+├── public/                       Landing site and local demo
 │   ├── index.html                The one-page site
 │   └── favicon.svg               Browser tab icon
 ├── .gitignore
 └── README.md
 ```
 
-Only the `public/` folder is published. Nothing else in this repository is visible on the website.
+GitHub Pages publishes the landing site from `public/` and excludes `public/app/`.
 
 ## Investment application demo
 
-The landing page remains at `/`. Its **Go to app** link opens `/app/`.
 The app uses plain HTML, CSS and JavaScript modules, with no runtime dependencies or build step.
-Hash routes (`/app/#/explore` and `/app/#/fund/spanish-sovereign`) work on GitHub Pages, including direct links and refreshes.
+Hash routes (`/app/#/explore` and `/app/#/fund/spanish-sovereign`) work on the local development server, including direct links and refreshes.
 
 With Node.js 22 or newer installed:
 

@@ -30,10 +30,13 @@ jobs:
       - name: Set up Pages
         uses: actions/configure-pages@v5
 
-      - name: Upload the public folder
+      - name: Stage the landing site
+        run: rsync -a --exclude="/app/" public/ _site/
+
+      - name: Upload the landing site
         uses: actions/upload-pages-artifact@v4
         with:
-          path: "public"
+          path: "_site"
 
       - name: Deploy to GitHub Pages
         id: deployment
