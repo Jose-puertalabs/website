@@ -1,6 +1,6 @@
 # Puerta Labs website
 
-Public website for Puerta Labs B.V., served with GitHub Pages.
+Public website for Puerta Labs, served with GitHub Pages.
 
 ## Structure
 
@@ -38,7 +38,7 @@ npm test
 ```
 
 `check` runs JavaScript syntax checks; tests cover fund data, filters, sorting and subscription arithmetic.
-There is no configured linter, TypeScript checker or build command. GitHub Pages continues to publish `public/` directly.
+There is no configured linter, TypeScript checker or build command. GitHub Pages excludes `public/app/` when staging the landing site.
 
 App files:
 
@@ -59,9 +59,6 @@ The existing policy below describes the public landing page. This explicitly req
 
 Preview a change before committing by downloading the file and opening it in a browser.
 
-Placeholders to replace before launch are listed in an HTML comment at the top of `index.html`
-(contact email, KVK number, registered address, VAT number).
-
 ## Deployment
 
 - Settings → Pages → Source must be set to **GitHub Actions**.
@@ -81,5 +78,5 @@ until licensing and partners allow it. See `internal/docs/02-regulatory-map.md`.
 
 ## Licence
 
-Copyright (c) Puerta Labs B.V. All rights reserved.
+Copyright (c) Puerta Labs. All rights reserved.
 No licence is granted to copy or reuse the code, text or brand assets.
